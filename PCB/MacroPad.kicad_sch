@@ -1241,28 +1241,58 @@
 		)
 	)
 	(junction
-		(at 88.9 152.4)
+		(at 189.23 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2bb4c08c-3e52-489e-999f-8aecfadeed6d")
+		(uuid "49c099c6-f287-4b8d-9638-1a93f49eaa67")
 	)
 	(junction
-		(at 88.9 135.89)
+		(at 189.23 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3fc3bf75-7cb7-4b07-a412-ec7304bb4f52")
+		(uuid "7150cb0d-6d47-470a-9be8-cf76680c2c3d")
 	)
 	(junction
-		(at 88.9 115.57)
+		(at 189.23 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8fa9e35c-1b32-4ca5-b741-0f6c47ca856f")
+		(uuid "7a874e17-eab4-45aa-968f-3c8af085d7bd")
+	)
+	(junction
+		(at 189.23 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d670746-6d58-45c3-a8b8-e4df5545b58f")
+	)
+	(junction
+		(at 189.23 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8572c598-bf11-405e-b2ba-407f2f089c75")
+	)
+	(junction
+		(at 189.23 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92132a35-5cbd-47c9-b494-89f103344b1a")
 	)
 	(junction
 		(at 151.13 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "94370fc2-8a9c-42e6-b520-fe2e60732b96")
+	)
+	(junction
+		(at 189.23 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95a5a929-4eaa-49ae-bb5e-19909a965c9c")
+	)
+	(junction
+		(at 189.23 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b04e3c62-7dce-41a4-bf75-3f1472322331")
 	)
 	(junction
 		(at 151.13 59.69)
@@ -1272,13 +1302,13 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 107.95) (xy 162.56 107.95)
+			(xy 199.39 137.16) (xy 205.74 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00e991c9-4171-4471-8bf1-0ef49fc28da4")
+		(uuid "0048221c-1833-4469-b378-1f93d484c791")
 	)
 	(wire
 		(pts
@@ -1292,17 +1322,47 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 115.57) (xy 100.33 125.73)
+			(xy 199.39 106.68) (xy 204.47 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "085c4589-5e30-433c-82b2-66371de1ff6c")
+		(uuid "0ebb8f04-f0c7-410b-884d-56791c7d22a6")
 	)
 	(wire
 		(pts
-			(xy 168.91 115.57) (xy 162.56 115.57)
+			(xy 189.23 96.52) (xy 189.23 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ef54771-3827-4b11-a44e-c23d82166cfa")
+	)
+	(wire
+		(pts
+			(xy 119.38 111.76) (xy 127 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11618af1-951a-49a8-bf23-33d9614ea237")
+	)
+	(wire
+		(pts
+			(xy 119.38 96.52) (xy 127 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "138d6cf6-16d1-441c-831a-774e4e913873")
+	)
+	(wire
+		(pts
+			(xy 165.1 115.57) (xy 162.56 115.57)
 		)
 		(stroke
 			(width 0)
@@ -1312,23 +1372,13 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 121.92) (xy 168.91 115.57)
+			(xy 119.38 100.33) (xy 127 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "14f493dd-036a-44a6-825f-3103e048bec1")
-	)
-	(wire
-		(pts
-			(xy 100.33 135.89) (xy 176.53 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "165ae7fa-644c-4ec6-b1b8-29f9220c88fa")
+		(uuid "16cfe9d6-8c14-4cd9-90b3-4a678f31d28a")
 	)
 	(wire
 		(pts
@@ -1342,33 +1392,23 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 95.25) (xy 88.9 115.57)
+			(xy 189.23 86.36) (xy 189.23 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2c32edca-54cb-40fb-9889-da738a5b7b58")
+		(uuid "2b2b85ad-6f5e-4452-a52c-ab2b648a3667")
 	)
 	(wire
 		(pts
-			(xy 100.33 125.73) (xy 172.72 125.73)
+			(xy 199.39 116.84) (xy 207.01 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3975baae-36a1-4029-a554-487c57292e22")
-	)
-	(wire
-		(pts
-			(xy 109.22 95.25) (xy 109.22 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c7fea2c-e62f-46a8-b7f1-4384ed684e37")
+		(uuid "449fbab1-8384-49f5-bb05-68b1535eddca")
 	)
 	(wire
 		(pts
@@ -1382,13 +1422,33 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 135.89) (xy 176.53 107.95)
+			(xy 199.39 147.32) (xy 207.01 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4d5acbcb-839a-4117-8136-79e86abf4ab1")
+		(uuid "539d7ece-c552-40ec-bbdf-65c775ea05f9")
+	)
+	(wire
+		(pts
+			(xy 189.23 127) (xy 189.23 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53f81952-9180-45a1-ad6b-2552683994a1")
+	)
+	(wire
+		(pts
+			(xy 162.56 107.95) (xy 165.1 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57606bd8-2351-4fe1-b9dd-85440d853373")
 	)
 	(wire
 		(pts
@@ -1402,23 +1462,13 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 95.25) (xy 88.9 95.25)
+			(xy 189.23 76.2) (xy 189.23 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5a93882f-8503-43dc-80ff-f9d8d7df893c")
-	)
-	(wire
-		(pts
-			(xy 88.9 152.4) (xy 88.9 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6dd659ad-a604-4085-8582-da760bd75ddc")
+		(uuid "6be8c470-a667-4d1b-99c0-c3215c380978")
 	)
 	(wire
 		(pts
@@ -1432,13 +1482,23 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 152.4) (xy 180.34 152.4)
+			(xy 189.23 66.04) (xy 189.23 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7989f410-eb26-4230-b3b7-ea8a1c2644d4")
+		(uuid "80b256c4-6bac-4fa1-ad90-7a539537689b")
+	)
+	(wire
+		(pts
+			(xy 189.23 106.68) (xy 189.23 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80f2e680-26a9-4ef9-959e-9adb8fe30c88")
 	)
 	(wire
 		(pts
@@ -1452,43 +1512,43 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 152.4) (xy 90.17 152.4)
+			(xy 189.23 116.84) (xy 189.23 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8618aec3-3e32-409a-be08-a91bb427c1ab")
+		(uuid "8b9ebd3a-bd52-4945-befc-e23873831206")
 	)
 	(wire
 		(pts
-			(xy 88.9 135.89) (xy 88.9 152.4)
+			(xy 162.56 104.14) (xy 165.1 104.14)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8832937d-9834-4fac-90dd-50e1c51e1da4")
+		(uuid "8c94fd7a-2619-4765-88a3-b45184619c9c")
 	)
 	(wire
 		(pts
-			(xy 109.22 121.92) (xy 168.91 121.92)
+			(xy 189.23 137.16) (xy 189.23 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "94dfa04a-8681-4305-ac03-25ac4f32078a")
+		(uuid "8f4aa784-29c1-475d-a255-858c3001657a")
 	)
 	(wire
 		(pts
-			(xy 88.9 135.89) (xy 90.17 135.89)
+			(xy 199.39 96.52) (xy 205.74 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a0c8e425-4ed2-4f53-bd38-46b472e724ac")
+		(uuid "9cf58f7f-6a98-4075-8d5b-4a52e66a8b38")
 	)
 	(wire
 		(pts
@@ -1502,6 +1562,26 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 92.71) (xy 127 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8e08248-5fd3-4715-a8bf-cc857bcf3699")
+	)
+	(wire
+		(pts
+			(xy 162.56 111.76) (xy 165.1 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa7b30c8-c990-4f44-a9b2-7d9b0244b826")
+	)
+	(wire
+		(pts
 			(xy 151.13 76.2) (xy 151.13 74.93)
 		)
 		(stroke
@@ -1509,6 +1589,16 @@
 			(type default)
 		)
 		(uuid "aacf3ad0-5592-488b-a61f-b52ca6c14bdd")
+	)
+	(wire
+		(pts
+			(xy 119.38 104.14) (xy 127 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aad4b36d-e4d8-4f53-ba00-b8bfb88e5461")
 	)
 	(wire
 		(pts
@@ -1522,77 +1612,237 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 104.14) (xy 162.56 104.14)
+			(xy 199.39 66.04) (xy 204.47 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bc1affeb-dade-4c41-a439-3a78546afcad")
+		(uuid "bd4b338c-e83c-40a9-b66a-1c645e3ba4f1")
 	)
 	(wire
 		(pts
-			(xy 88.9 115.57) (xy 88.9 135.89)
+			(xy 199.39 76.2) (xy 204.47 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bcaefcbd-cdae-420f-8b84-c26f525236b7")
+		(uuid "ce41da52-8c0a-46b7-a8c2-de59b10f7a28")
 	)
 	(wire
 		(pts
-			(xy 88.9 115.57) (xy 90.17 115.57)
+			(xy 199.39 86.36) (xy 205.74 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c1f0cb8d-8978-4b6f-9a12-a084e8f4bda8")
+		(uuid "eb90a116-000d-438f-b4d6-053e34b47718")
 	)
 	(wire
 		(pts
-			(xy 180.34 152.4) (xy 180.34 104.14)
+			(xy 189.23 147.32) (xy 189.23 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cc6925d1-42b6-4bef-b177-76ceb5dbba1e")
+		(uuid "eb926dee-42a7-4dda-b508-4eb28bd04fde")
 	)
 	(wire
 		(pts
-			(xy 172.72 125.73) (xy 172.72 111.76)
+			(xy 199.39 127) (xy 208.28 127)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d56341dd-0160-4516-b143-64d0f5b1dbfb")
+		(uuid "f5ece5a7-2f1b-4e69-972e-bda182f09be3")
 	)
-	(wire
-		(pts
-			(xy 172.72 111.76) (xy 162.56 111.76)
+	(label "Button1"
+		(at 165.1 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3f8eaf5-e864-46e6-a74e-fc6ab2d0485c")
+		(uuid "059e39bf-3967-42bb-bd37-88f1c8207fe3")
 	)
-	(wire
-		(pts
-			(xy 101.6 95.25) (xy 109.22 95.25)
+	(label "Button1"
+		(at 204.47 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "12bfa885-3ece-41cd-8c3b-2899c86fb6a2")
+	)
+	(label "Button5"
+		(at 119.38 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
-		(uuid "fe72570a-69ed-4617-997d-87cb0ad27c0b")
+		(uuid "37a6ea8c-985f-43be-a980-4425a7992bf8")
+	)
+	(label "Button9"
+		(at 119.38 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "39727589-39fb-444d-bbbc-9fd2c1ecf006")
+	)
+	(label "Button4"
+		(at 205.74 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41e75d2b-94a1-431e-9303-df54199ff873")
+	)
+	(label "Button9"
+		(at 207.01 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "587a4afe-0cad-48f4-bb43-d2cabc44cd7c")
+	)
+	(label "Button8"
+		(at 205.74 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5e8df452-3c85-461f-b8c5-1badf60edc4a")
+	)
+	(label "Button3"
+		(at 205.74 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "662fccbc-ba9c-44b1-abcc-7c166e492bf4")
+	)
+	(label "Button7"
+		(at 119.38 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "749ef97b-b83d-404d-b3de-4def93179d36")
+	)
+	(label "Button4"
+		(at 165.1 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78ba36b6-9385-4ff3-a978-be0a03479632")
+	)
+	(label "Button6"
+		(at 207.01 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87d0187d-8d94-42f0-b80e-e725c955e6e8")
+	)
+	(label "Button2"
+		(at 204.47 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "adae7223-5277-45da-8298-4a1205a8fd6e")
+	)
+	(label "Button6"
+		(at 119.38 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b33d9c7c-9f8a-48e0-aaee-de6d0c0424e7")
+	)
+	(label "Button5"
+		(at 204.47 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bcb90b5c-30d0-42d2-886e-e305218c064d")
+	)
+	(label "Button8"
+		(at 119.38 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bce01380-1d9a-4259-874b-71815496b1c7")
+	)
+	(label "Button3"
+		(at 165.1 111.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be426e90-4711-4d23-8454-77e81db6cfc4")
+	)
+	(label "Button7"
+		(at 208.28 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e60f6e3a-5ff6-4b2a-9b16-b7874a8974df")
+	)
+	(label "Button2"
+		(at 165.1 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fdad2c85-e03b-4329-a084-00204c33ceae")
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 95.25 135.89 0)
+		(at 194.31 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1601,7 +1851,7 @@
 		(fields_autoplaced yes)
 		(uuid "2c016141-df0b-4fae-9558-0b72130a59c0")
 		(property "Reference" "SW3"
-			(at 95.25 128.27 0)
+			(at 194.31 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1609,7 +1859,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 95.25 130.81 0)
+			(at 194.31 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1617,7 +1867,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 95.25 130.81 0)
+			(at 194.31 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1626,7 +1876,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 95.25 130.81 0)
+			(at 194.31 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1635,7 +1885,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 95.25 135.89 0)
+			(at 194.31 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1660,7 +1910,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 96.52 95.25 0)
+		(at 194.31 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1669,7 +1919,7 @@
 		(fields_autoplaced yes)
 		(uuid "384257fc-f66b-4b85-a836-8d38750a19cf")
 		(property "Reference" "SW1"
-			(at 96.52 87.63 0)
+			(at 194.31 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1677,7 +1927,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 96.52 90.17 0)
+			(at 194.31 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1685,7 +1935,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 96.52 90.17 0)
+			(at 194.31 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1694,7 +1944,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 96.52 90.17 0)
+			(at 194.31 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1703,7 +1953,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 96.52 95.25 0)
+			(at 194.31 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1793,6 +2043,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 194.31 116.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7cbed76d-fd64-4e59-9bd7-eb6e3fab2f38")
+		(property "Reference" "SW6"
+			(at 194.31 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 194.31 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 194.31 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 194.31 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a9cc85e9-1bca-4d05-bdbd-b47ad5cef07c")
+		)
+		(pin "2"
+			(uuid "64774862-da19-46b2-bc25-f89cb7f722df")
+		)
+		(instances
+			(project "MacroPad"
+				(path "/5b771bd2-e44e-47da-9a90-92fb244cbde9"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LED:SK6812MINI")
 		(at 151.13 67.31 0)
 		(unit 1)
@@ -1870,7 +2188,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 167.64 0)
+		(at 189.23 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1879,7 +2197,7 @@
 		(fields_autoplaced yes)
 		(uuid "8bc307a1-c36c-48ef-8c24-c893b4bf3842")
 		(property "Reference" "#PWR01"
-			(at 88.9 173.99 0)
+			(at 189.23 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1888,7 +2206,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 172.72 0)
+			(at 189.23 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1896,7 +2214,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 167.64 0)
+			(at 189.23 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1905,7 +2223,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 167.64 0)
+			(at 189.23 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1914,7 +2232,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 167.64 0)
+			(at 189.23 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1936,7 +2254,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 95.25 152.4 0)
+		(at 194.31 96.52 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1945,7 +2263,7 @@
 		(fields_autoplaced yes)
 		(uuid "9c0954d6-ecf7-43d1-91ea-0dc6ada90e5c")
 		(property "Reference" "SW4"
-			(at 95.25 144.78 0)
+			(at 194.31 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1953,7 +2271,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 95.25 147.32 0)
+			(at 194.31 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1961,7 +2279,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 95.25 147.32 0)
+			(at 194.31 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1970,7 +2288,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 95.25 147.32 0)
+			(at 194.31 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1979,7 +2297,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 95.25 152.4 0)
+			(at 194.31 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2064,6 +2382,210 @@
 			(project ""
 				(path "/5b771bd2-e44e-47da-9a90-92fb244cbde9"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 194.31 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9ed050db-bea8-48cd-9a65-e439988f6989")
+		(property "Reference" "SW5"
+			(at 194.31 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 194.31 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 194.31 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 194.31 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5c9b60ce-d2b1-434a-bb34-7b41034110a8")
+		)
+		(pin "2"
+			(uuid "9e7d1cb7-2a44-4231-a284-a43df3655456")
+		)
+		(instances
+			(project "MacroPad"
+				(path "/5b771bd2-e44e-47da-9a90-92fb244cbde9"
+					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 194.31 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b341b19c-edb8-44b0-8cd2-5c29b20fe5f2")
+		(property "Reference" "SW9"
+			(at 194.31 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 194.31 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 194.31 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 194.31 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4bb0a863-f0ee-4a1c-8a45-d2d08ca8c477")
+		)
+		(pin "2"
+			(uuid "28130a57-d732-4e44-8d53-4df8266650e1")
+		)
+		(instances
+			(project "MacroPad"
+				(path "/5b771bd2-e44e-47da-9a90-92fb244cbde9"
+					(reference "SW9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 194.31 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bb09f591-e2d3-4012-b26b-f5bb6ee880a9")
+		(property "Reference" "SW8"
+			(at 194.31 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 194.31 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 194.31 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 194.31 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "df0a1009-f3f6-48dc-b969-4caf4bce6405")
+		)
+		(pin "2"
+			(uuid "3d927230-01e8-45f5-8a15-601482798146")
+		)
+		(instances
+			(project "MacroPad"
+				(path "/5b771bd2-e44e-47da-9a90-92fb244cbde9"
+					(reference "SW8")
 					(unit 1)
 				)
 			)
@@ -2212,6 +2734,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 194.31 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c38f0de1-05d1-4489-b47d-e61b07e18d75")
+		(property "Reference" "SW7"
+			(at 194.31 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 194.31 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 194.31 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 194.31 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9b65ecf7-7cc6-4d04-8382-1b719255b3ba")
+		)
+		(pin "2"
+			(uuid "e4fdc436-55c9-4b9a-a8ca-ef79e6d0348a")
+		)
+		(instances
+			(project "MacroPad"
+				(path "/5b771bd2-e44e-47da-9a90-92fb244cbde9"
+					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "OPL Library:XIAO-RP2040-DIP")
 		(at 130.81 87.63 0)
 		(unit 1)
@@ -2317,7 +2907,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 95.25 115.57 0)
+		(at 194.31 76.2 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2326,7 +2916,7 @@
 		(fields_autoplaced yes)
 		(uuid "e455586f-227a-4ca7-aac0-21ac8f023e99")
 		(property "Reference" "SW2"
-			(at 95.25 107.95 0)
+			(at 194.31 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2334,7 +2924,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 95.25 110.49 0)
+			(at 194.31 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2342,7 +2932,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 95.25 110.49 0)
+			(at 194.31 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2351,7 +2941,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 95.25 110.49 0)
+			(at 194.31 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2360,7 +2950,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 95.25 115.57 0)
+			(at 194.31 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
