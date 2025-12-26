@@ -4,7 +4,7 @@
 
 ### Inspiration
 
-I Wanted to Do a simple project that would teach me the basics of pcb design and KiCADD
+I Wanted to Do a simple project that would teach me the basics of pcb design and KiCAD
 
 ### Challenges
 
@@ -13,10 +13,10 @@ This was my first time using KiCad or any PCB software. It still fells a little 
 ### Specifications
 
 BOM: 
-- 4x Cherry MX Switches
+- 9x Cherry MX Switches
 - 2x SK6812 MINI Leds
 - 1x XIAO RP2040
-- 4x Blank DSA Keycaps
+- 9x Blank DSA Keycaps
 - 4x M3x16 Bolt
 - 4x M3 Heatset
 
